@@ -1,0 +1,26 @@
+<div class="chat-box">
+    <h2>🤖 Web Chatbot</h2>
+
+    <div id="chatbox"></div>
+
+    <input type="text" id="userInput">
+    <button onclick="send()">Send</button>
+</div>
+
+<script>
+function send() {
+    let msg = document.getElementById("userInput").value;
+
+    document.getElementById("chatbox").innerHTML +=
+    "<div class='user'>You: " + msg + "</div>";
+
+    fetch("/get?msg=" + msg)
+    .then(res => res.text())
+    .then(data => {
+        document.getElementById("chatbox").innerHTML +=
+        "<div class='bot'>Bot: " + data + "</div>";
+    });
+
+    document.getElementById("userInput").value = "";
+}
+</script>

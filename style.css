@@ -1,0 +1,27 @@
+.user {
+    display: flex;
+    justify-content: flex-end;
+    margin: 5px;
+}
+
+.user span {
+    background: #007bff;
+    color: white;
+    padding: 8px 10px;
+    border-radius: 10px;
+    max-width: 70%;
+}
+
+.bot {
+    display: flex;
+    justify-content: flex-start;
+    margin: 5px;
+}
+
+.bot span {
+    background: #e5e5e5;
+    color: black;
+    padding: 8px 10px;
+    border-radius: 10px;
+    max-width: 70%;
+}
